@@ -321,8 +321,8 @@
   <!-- work -->
   <g transform="translate(10, 192)" class="msg-4">
     <rect width="380" height="66" rx="18" class="bubble" />
-    <text x="15" y="27">I'm a full stack software engineer, currently</text>
-    <text x="15" y="50">working at AutogenAI.</text>
+    <text x="15" y="27">I'm currently at The Economist, helping</text>
+    <text x="15" y="50">teams get the most out of AI.</text>
 
   </g>
 
